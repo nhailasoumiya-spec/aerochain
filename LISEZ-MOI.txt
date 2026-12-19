@@ -1,0 +1,9 @@
+AEROCHAIN V5 - prototype universitaire
+Ouvrir le dossier dans VS Code, puis index.html avec Live Server.
+Conserver le fichier Excel original M2. Les données JS sont une copie locale, pas une synchronisation Excel.
+Membre 1 : Architecture, référentiel, fournisseurs, achats, clients.
+Membre 3 : Entrepôt, réceptions, mouvements, BOM, OF, postes, simulation journalière.
+Les produits PF-001/PF-002 et les capacités sont des hypothèses pédagogiques. Les cadences initiales reproduisent les cinq demandes M2. Les coûts financiers sont également hypothétiques.
+Test : réceptionner PO-001 une seule fois ; créer un OF PF-001 de 10 unités et le terminer : consommation 10 CMP-001, 50 CMP-002, 100 CMP-004 ; créer une commande client de 10 PF-001 et la livrer.
+Simulation : comparer EXP-01 et EXP-02, modifier le stock CMP-001 dans Stocks & Finance à 150, tester 0 puis 240 unités de protection. D'autres composants peuvent limiter la production : une protection CMP-001 ne garantit pas une amélioration.
+Les scénarios sont indépendants. Ne pas cumuler leurs réceptions dans une même expérience. Exporter une sauvegarde avant modification. Les résultats de simulation sont exportables CSV, les données JSON. AnyLogic et IA ne sont pas connectés. Le modèle journalier agrège les postes et ne simule pas les files d'attente ni les échéances clients. Les coûts d'arrêt sont approximés avec un taux équivalent CMP-001. Le BFR est limité au stock. L'optimisation compare des stratégies discrètes.
